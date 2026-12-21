@@ -1,3 +1,11 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/gcad3d-logo-horizontal.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/brand/gcad3d-logo-mono-dark.svg">
+    <img alt="gCAD3D" src="./assets/brand/gcad3d-logo-horizontal.svg" height="56">
+  </picture>
+</p>
+
 # gCAD3D — Comunidad & Beta Testers
 
 > [!WARNING]
