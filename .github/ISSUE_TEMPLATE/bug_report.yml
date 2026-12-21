@@ -1,0 +1,39 @@
+name: Bug Report / Reportar un fallo
+description: Reporta un error técnico indicando tu dispositivo, pasos para reproducir y una captura o archivo .STEP/.gcad.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a estabilizar **gCAD3D**. Completa estos 3 campos para que podamos reproducir el problema rápidamente.
+
+  - type: input
+    id: device_browser
+    attributes:
+      label: "Dispositivo / navegador (Device / Browser)"
+      description: "Indica tu equipo, sistema operativo y navegador si usaste la Web Demo."
+      placeholder: "ej. iPad Pro + Apple Pencil / Mac M2 (macOS) / Windows 11 / Chrome 131"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducir (Steps to reproduce)"
+      description: "Describe paso a paso cómo provocar el fallo y qué resultado esperabas."
+      placeholder: |
+        1. Crear un boceto en el plano XY y dibujar un rectángulo de 40×20 mm
+        2. Extruir 15 mm
+        3. Aplicar Fillet de 3 mm en la arista superior → ocurre error / crash
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Captura de pantalla o archivo .STEP / .gcad (si aplica)"
+      description: "Arrastra y suelta aquí capturas de pantalla, video corto o un archivo .STEP / .gcad (comprimido en .zip si GitHub lo solicita) que ayude a reproducir el caso."
+      placeholder: "Pega capturas o adjunta el archivo .STEP / .gcad aquí..."
+    validations:
+      required: false
