@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Fase Alpha / Beta temprana:** gCAD3D está en desarrollo activo. **No lo uses todavía para piezas críticas** ni fabricación de producción sin verificar previamente tolerancias e integridad estructural.
 
-Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicación CAD 3D paramétrica y de modelado directo inspirada en Shapr3D, construida con OpenCascade (B-Rep WASM), Rust (`kurbo`), Three.js y Tauri v2.
+Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicación CAD 3D paramétrica y de modelado directo de alta precisión diseñada para escritorio y tablet con lápiz óptico (*stylus*), construida con OpenCascade (B-Rep WASM), Rust (`kurbo`), Three.js y Tauri v2.
 
 ---
 
