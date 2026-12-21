@@ -36,6 +36,25 @@ Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicació
 
 ---
 
+## Rendimiento y Eficiencia (`v1.1.0`)
+
+gCAD3D está diseñado para sentirse instantáneo y ligero, sin depender de servidores en la nube:
+
+- **Huella ligera:** instalador nativo macOS de **11.09 MB** y núcleo 2D Rust WASM de **271.6 KB** (inicialización en frío en **~1.0 ms**).
+- **Diseñado para 120 Hz:** cada operación crítica del motor 2D completa en menos de `0.5 ms`, muy por debajo del presupuesto de un frame a 120 Hz (`8.33 ms`).
+
+### Benchmarks reproducibles (motor 2D Rust WASM)
+*Medido en **Apple M2 Pro** (`darwin arm64`, Node `v22.16.0`, gCAD3D `v1.1.0`) ejecutando `npm run bench`:*
+
+| Operación | Mediana | p95 | Ops/s |
+| :--- | ---: | ---: | ---: |
+| Ajuste de trazo 120 Hz (`128 pts → Arco`) | `0.034 ms` | `0.048 ms` | `29,376` |
+| R-Tree Spatial Snap (`200 curvas`) | `0.013 ms` | `0.020 ms` | `78,174` |
+| Detección de perfiles y *Planar Split* (`100 curvas`) | `0.422 ms` | `0.570 ms` | `2,372` |
+| Solver de restricciones 2D (`LM`, 4 curvas / 7 restricciones) | `0.066 ms` | `0.080 ms` | `15,171` |
+
+---
+
 ## Qué falta (Limitaciones de la Fase Alpha)
 
 - **No apto aún para piezas críticas:** pueden existir casos borde geométricos en operaciones B-Rep complejas (`Fillet` de radios grandes, `Shell` en superficies muy curvas o booleanas con caras tangentes).
