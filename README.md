@@ -48,7 +48,7 @@ Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicació
 
 gCAD3D está diseñado para sentirse instantáneo y ligero, sin depender de servidores en la nube:
 
-- **Huella ligera:** instalador nativo macOS de **11.09 MB** y núcleo 2D Rust WASM de **271.6 KB** (inicialización en frío en **~1.0 ms**).
+- **Huella ligera:** instalador nativo de **9.2 MB en Windows (`.exe`)** / **11.1 MB en macOS (`.dmg`)** y núcleo 2D Rust WASM de **271.6 KB** (inicialización en frío en **~1.0 ms**).
 - **Diseñado para 120 Hz:** cada operación crítica del motor 2D completa en menos de `0.5 ms`, muy por debajo del presupuesto de un frame a 120 Hz (`8.33 ms`).
 
 ### Benchmarks reproducibles (motor 2D Rust WASM)
@@ -67,8 +67,8 @@ gCAD3D está diseñado para sentirse instantáneo y ligero, sin depender de serv
 
 - **No apto aún para piezas críticas:** pueden existir casos borde geométricos en operaciones B-Rep complejas (`Fillet` de radios grandes, `Shell` en superficies muy curvas o booleanas con caras tangentes).
 - **Instaladores y firma digital:**
-  - Actualmente publicamos el instalador de **macOS (`.dmg`)** sin notarización comercial de Apple (en la primera apertura puede requerir clic derecho → *Abrir* o permitirlo en *Ajustes del Sistema → Privacidad y seguridad*).
-  - Instaladores nativos para **Windows**, **Linux** y builds **TestFlight (iPadOS)** se irán sumando en próximos releases.
+  - Actualmente publicamos instaladores nativos para **macOS (`.dmg`)** y **Windows x64 (`.exe` / `.msi`)** en [Releases](https://github.com/Gualo24/gcad3d-community/releases/latest) sin firma comercial aún (en macOS puede requerir clic derecho → *Abrir*; en Windows SmartScreen: *Más información → Ejecutar de todas formas*).
+  - Las builds **TestFlight (iPadOS)** e instaladores de **Linux** se irán sumando en los próximos pasos de esta beta.
 - **Sin ensamblajes multi-archivo ni nube:** el enfoque actual es modelado local (`.gcad`) por proyecto; los ensamblajes vinculados y sincronización cloud llegarán más adelante.
 - **Telemetría de errores en modo `beta`:** las builds de prueba envían únicamente trazas de errores anónimas (sin mallas binarias ni archivos del usuario) para ayudarnos a corregir fallos rápido.
 
