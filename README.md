@@ -1,0 +1,59 @@
+# gCAD3D — Comunidad & Beta Testers
+
+> [!WARNING]
+> **Fase Alpha / Beta temprana:** gCAD3D está en desarrollo activo. **No lo uses todavía para piezas críticas** ni fabricación de producción sin verificar previamente tolerancias e integridad estructural.
+
+Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicación CAD 3D paramétrica y de modelado directo inspirada en Shapr3D, construida con OpenCascade (B-Rep WASM), Rust (`kurbo`), Three.js y Tauri v2.
+
+---
+
+## Enlaces rápidos
+
+- **Web Demo (sin instalar):** [https://gcad3d-production.up.railway.app](https://gcad3d-production.up.railway.app)
+- **Descargar última versión (Releases):** [Releases de gCAD3D](https://github.com/Gualo24/gcad3d-community/releases/latest)
+- **Enviar Feedback / Reportar un fallo:** [Abrir formulario de feedback](https://github.com/Gualo24/gcad3d-community/issues/new?template=feedback.yml)
+- **Registro de cambios:** [CHANGELOG.md](./CHANGELOG.md)
+
+---
+
+## Qué funciona hoy (`v1.1.0`)
+
+- **Bocetado 2D de precisión (Rust WASM + `kurbo`):**
+  - Primitivas: Línea, Arco, Círculo, Rectángulo, Polígono, Elipse, Slot, Spline (`BSpline`) y Texto 2D.
+  - Restricciones geométricas con feedback visual **Azul (libre) / Verde (definido)** y cotas editables.
+  - Herramientas de edición 2D: `Trim`, `Extend`, `Offset`, `Fillet 2D`, `Pattern`, `Project as Sketch` y borrado individual de curvas (`⌫` / `Delete`).
+- **Modelado 3D B-Rep (OpenCascade en Web Worker):**
+  - `Extrude` (con Draft y Auto Boolean), `Revolve` (incluyendo helicoidal), `Sweep`, `Loft` con guías, `Fill` (`G0`/`G1`/`G2`), `Shell`, `Offset Face`, `Fillet`, `Chamfer`, `Split Body`, `Replace Face`, `ISO Thread`, `Wrap/Emboss`, `Bridge Curve` e `Intersection Curve`.
+  - Booleanas explícitas (`Union`, `Subtract`, `Intersect`) y transformaciones (`Move/Rotate` con pivote magnético, `Mirror`, `Scale`, `Pattern`).
+- **Historial Paramétrico (DAG) y Variables:**
+  - Árbol de historial no destructivo, variables globales con expresiones y autoguardado local en formato `.gcad`.
+- **Inspección, análisis y planos 2D:**
+  - Inspector `Measure` en vivo, paleta global **Command Search** (`⌘F` / `Ctrl+F` / `X`), modos `Zebra`, `Draft`, `Overhang`, `Section View`, `X-Ray`, presets PBR y planos 2D **ISO A4 (SVG)**.
+- **Importación y exportación CAD:**
+  - `STEP`, `STL`, `3MF`, `OBJ`, `GLB`, `DXF` y `SVG`.
+- **Multiplataforma y soporte táctil:**
+  - Interfaz bilingüe (`ES` / `EN`), modo oscuro/claro y soporte para **iPadOS / Touch Mode** con stylus.
+
+---
+
+## Qué falta (Limitaciones de la Fase Alpha)
+
+- **No apto aún para piezas críticas:** pueden existir casos borde geométricos en operaciones B-Rep complejas (`Fillet` de radios grandes, `Shell` en superficies muy curvas o booleanas con caras tangentes).
+- **Instaladores y firma digital:**
+  - Actualmente publicamos el instalador de **macOS (`.dmg`)** sin notarización comercial de Apple (en la primera apertura puede requerir clic derecho → *Abrir* o permitirlo en *Ajustes del Sistema → Privacidad y seguridad*).
+  - Instaladores nativos para **Windows**, **Linux** y builds **TestFlight (iPadOS)** se irán sumando en próximos releases.
+- **Sin ensamblajes multi-archivo ni nube:** el enfoque actual es modelado local (`.gcad`) por proyecto; los ensamblajes vinculados y sincronización cloud llegarán más adelante.
+- **Telemetría de errores en modo `beta`:** las builds de prueba envían únicamente trazas de errores anónimas (sin mallas binarias ni archivos del usuario) para ayudarnos a corregir fallos rápido.
+
+---
+
+## Cómo reportar feedback
+
+Tu opinión directa es lo más valioso en esta etapa. Usa el botón **Enviar Feedback** dentro de gCAD3D o abre directamente un reporte aquí:
+
+👉 **[Enviar Feedback (3 campos rápidos)](https://github.com/Gualo24/gcad3d-community/issues/new?template=feedback.yml)**
+
+Solo te pediremos:
+1. **¿Qué intentaste hacer?**
+2. **¿Qué pasó?**
+3. **Dispositivo** (ej. *iPad Air + Pencil*, *Mac M2*, *Windows 11*)

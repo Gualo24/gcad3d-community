@@ -1,0 +1,36 @@
+name: Enviar Feedback / Reportar problema
+description: Cuéntanos qué intentaste hacer, qué pasó y en qué dispositivo probaste gCAD3D.
+title: "[Feedback] "
+labels: ["beta-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por probar **gCAD3D**! Completa estos 3 campos breves para ayudarnos a reproducir y mejorar la experiencia.
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: "¿Qué intentaste hacer?"
+      description: "Describe brevemente la acción o herramienta que estabas usando (ej. crear un boceto en una cara y extruir 10 mm)."
+      placeholder: "Intenté aplicar un Fillet de 3 mm en la arista superior de un cubo..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: happened
+    attributes:
+      label: "¿Qué pasó?"
+      description: "Cuéntanos el resultado real, si apareció algún error o si el comportamiento fue distinto a lo esperado. Puedes pegar capturas aquí."
+      placeholder: "La pieza desapareció / mostró error / la interfaz se congeló..."
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: "Dispositivo"
+      description: "Indica tu equipo, sistema operativo y si usas ratón, trackpad o lápiz óptico."
+      placeholder: "ej. iPad Air + Apple Pencil / Mac M2 (macOS) / Windows 11"
+    validations:
+      required: true
