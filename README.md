@@ -21,7 +21,6 @@
 Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicación CAD 3D paramétrica y de modelado directo de alta precisión diseñada para escritorio y tablet con lápiz óptico (*stylus*), construida con OpenCascade (B-Rep WASM), Rust (`kurbo`), Three.js y Tauri v2.
 
 ### Enlaces rápidos
-- **Web Demo (sin instalar):** [https://gcad3d-production.up.railway.app](https://gcad3d-production.up.railway.app)
 - **Descargar instaladores (macOS `.dmg` · Windows `.exe` / `.msi`):** [Releases de gCAD3D (`v1.1.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
 - **TestFlight (iPadOS):** *En revisión de Apple — el enlace público se activará aquí en cuanto sea aprobado*
 - **Comunidad (Ideas, Soporte y Showcase):** [GitHub Discussions](https://github.com/Gualo24/gcad3d-community/discussions)
@@ -62,7 +61,6 @@ Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicació
 Welcome to the public community repository for **gCAD3D**, a precision parametric and direct 3D CAD application built for desktop and stylus-enabled tablets using OpenCascade (B-Rep WASM), Rust (`kurbo`), Three.js, and Tauri v2.
 
 ### Quick Links
-- **Web Demo (no install required):** [https://gcad3d-production.up.railway.app](https://gcad3d-production.up.railway.app)
 - **Download Installers (macOS `.dmg` · Windows `.exe` / `.msi`):** [gCAD3D Releases (`v1.1.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
 - **TestFlight (iPadOS):** *In Apple Beta Review — public join link will be posted here once approved*
 - **Community (Ideas, Support & Showcase):** [GitHub Discussions](https://github.com/Gualo24/gcad3d-community/discussions)

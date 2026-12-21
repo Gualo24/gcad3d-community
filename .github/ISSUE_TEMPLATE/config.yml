@@ -3,6 +3,3 @@ contact_links:
   - name: "Comunidad y Discussions (Ideas, Soporte, Showcase)"
     url: "https://github.com/Gualo24/gcad3d-community/discussions"
     about: "Comparte ideas del roadmap, pide ayuda o muestra piezas creadas con gCAD3D."
-  - name: "Probar Web Demo de gCAD3D"
-    url: "https://gcad3d-production.up.railway.app"
-    about: "Abre gCAD3D directamente en tu navegador sin instalar nada."
