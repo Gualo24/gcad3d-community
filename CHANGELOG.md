@@ -4,6 +4,24 @@ Todas las versiones siguen **Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`)**.
 
 ---
 
+## `v1.2.0` — 2026-12-22 (Beta Testers Release)
+
+### Added
+- Instaladores nativos para **Linux (`x64`)**: `.deb` y `.AppImage` junto a macOS (`.dmg`), Windows (`.exe` / `.msi`) e iPadOS (TestFlight).
+- Edición paramétrica de `Offset Plane` (`offsetMm`) directamente en **Historial** con recálculo sincronizado de bocetos y extrusiones derivadas.
+- Selector **Affected Bodies** en **Extruir** para cortar o unir selectivamente sobre cuerpos específicos, y barra de colocación numérica exacta para **Polygon**.
+- Cuatro nuevos tutoriales paso a paso bilingües (`ES`/`EN`, 11 en total): *Doble Junta Cardán*, *Soporte Articulado para Teléfono*, *Tornillo y Tuerca Hexagonal* y *Soporte de Enchufe para Teléfono*.
+
+### Changed
+- Rediseño compacto de la barra superior (isotipo cuadrado, botones solo-icono para autoguardado y Feedback, mayor holgura frente al **ViewCube** con **Historial** abierto).
+- Reposicionamiento del inspector **Measure** por encima de la barra de filtros sin activar gizmos ni extrusión directa accidentalmente.
+
+### Fixed
+- Alineación exacta de `Offset Plane` desde `ZX` (normal y ejes locales sin rotación de 90°), proyección del origen mundial en **Sketch on Face**, prioridad de profundidad para bocetos coplanares y soporte de `Shift+click` multirregión/multiarista.
+- Corrección de `Revolve` helicoidal con `Subtract` (6+ vueltas), visibilidad de `Move / Rotate`, propagación de **Cadena tangente** en arcos de fillet teselados y etiquetas dinámicas de ejes en bocetos.
+
+---
+
 ## `v1.1.0` — 2026-12-19 (Beta Testers Release)
 
 ### Added
