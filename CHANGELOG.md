@@ -4,6 +4,22 @@ Todas las versiones siguen **Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`)**.
 
 ---
 
+## `v1.3.0` — 2026-12-25 (Beta Testers Release)
+
+### Added
+- **Extrusión directa multi-perfil:** al pulsar `E` o **Tools → Extrude** sobre un boceto con múltiples perfiles cerrados (p. ej. 4× M3 / M4), se pre-seleccionan automáticamente todos los perfiles de primer nivel, además de la acción rápida **Todos los perfiles** en el HUD y visibilidad/selección de perfiles a través de sólidos cuando `Extrude` o `Through` está activo.
+- **Opción Pasante (`Through All`) y claridad en modo Simétrico:** el HUD muestra explícitamente `Total: X mm (±Y mm)` y `Simétrico (±½)`, y en modo `Subtract` calcula automáticamente la profundidad pasante según el bounding box del sólido objetivo.
+- **Manual de Usuario completo bilingüe (`ES`/`EN`):** 10 capítulos, 44 guías prácticas, búsqueda global y tabla filtrable de 56 atajos de teclado en [gcad3d.com.do](https://gcad3d.com.do).
+- **Workflow CI dedicado para Linux (`x64`):** generación repetible de instaladores `.deb` y `.AppImage` junto a macOS y Windows.
+
+### Changed
+- **Auto-ocultado de bocetos consumidos:** tras confirmar `Extrude`, `Revolve`, `Sweep` o `Loft`, el boceto consumido se oculta automáticamente en el viewport, manteniéndose accesible y reactivable desde **Items**.
+
+### Fixed
+- **Selección de aristas ocultas y seguridad al orbitar (`Fillet` / `Chamfer`):** en modo **Through**, las aristas tienen prioridad sobre caras solapadas (prefiriendo aristas no seleccionadas cuando se solapan), `Shift + clic` ya no es interceptado como órbita y orbitar nunca limpia la selección activa de aristas.
+
+---
+
 ## `v1.2.0` — 2026-12-22 (Beta Testers Release)
 
 ### Added

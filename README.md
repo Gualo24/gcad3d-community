@@ -22,29 +22,29 @@ Bienvenido al repositorio público de la comunidad de **gCAD3D**, una aplicació
 
 ### Enlaces rápidos
 - **Portal Web, Manual y Tutoriales:** [gcad3d.com.do](https://gcad3d.com.do)
-- **Descargar instaladores (macOS `.dmg` · Windows `.exe` / `.msi` · Linux `.deb` / `.AppImage`):** [Releases de gCAD3D (`v1.2.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
+- **Descargar instaladores (macOS `.dmg` · Windows `.exe` / `.msi` · Linux `.deb` / `.AppImage`):** [Releases de gCAD3D (`v1.3.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
 - **TestFlight (iPadOS):** *En revisión de Apple — el enlace público se activará aquí en cuanto sea aprobado*
 - **Comunidad (Ideas, Soporte y Showcase):** [GitHub Discussions](https://github.com/Gualo24/gcad3d-community/discussions)
 - **Reportar un fallo (Bug Report):** [Abrir Bug Report](https://github.com/Gualo24/gcad3d-community/issues/new?template=bug_report.yml)
 - **Enviar Feedback rápido:** [Formulario de Feedback](https://github.com/Gualo24/gcad3d-community/issues/new?template=feedback.yml)
 - **Registro de cambios:** [CHANGELOG.md](./CHANGELOG.md)
 
-### Qué funciona hoy (`v1.2.0`)
-- **Viewport 3D y Bocetado 2D a 120 Hz (Rust WASM + `kurbo`):** líneas, arcos, círculos, rectángulos, polígonos (con barra numérica exacta), elipses, ranuras (*slot*), `BSpline`, `Text 2D`, snap espacial R-Tree, restricciones Azul/Verde, `Trim`, `Extend`, `Offset`, `Fillet 2D`, `Pattern`, `Project as Sketch` y **Sketch on Face** con origen mundial proyectado.
-- **Modelado 3D B-Rep (OpenCascade en Web Worker):** `Extrude` (con Draft, Auto Boolean, **Affected Bodies** y `Shift+click` multirregión), `Revolve` (con roscas helicoidales `Subtract`), `Sweep`, `Loft`, `Fill` (`G0`/`G1`/`G2`), `Shell`, `Offset Face`, `Fillet` (con **Cadena tangente**), `Chamfer`, `Split Body`, `Replace Face`, `ISO Thread`, `Wrap/Emboss`, Booleanas (`Union`, `Subtract`, `Intersect`) y transformaciones (`Move/Rotate`, `Mirror`, `Scale`, `Pattern`).
+### Qué funciona hoy (`v1.3.0`)
+- **Viewport 3D y Bocetado 2D a 120 Hz (Rust WASM + `kurbo`):** líneas, arcos, círculos, rectángulos, polígonos (con barra numérica exacta), elipses, ranuras (*slot*), `BSpline`, `Text 2D`, snap espacial R-Tree, restricciones Azul/Verde, `Trim`, `Extend`, `Offset`, `Fillet 2D`, `Pattern`, `Project as Sketch`, **Sketch on Face** con origen mundial proyectado y auto-ocultado de bocetos consumidos.
+- **Modelado 3D B-Rep (OpenCascade en Web Worker):** `Extrude` (extrusión directa multi-perfil, modo **Simétrico** con lectura `Total (±mitad)`, corte **Pasante / Through All**, Draft, Auto Boolean y **Affected Bodies**), `Revolve` (con roscas helicoidales `Subtract`), `Sweep`, `Loft`, `Fill` (`G0`/`G1`/`G2`), `Shell`, `Offset Face`, `Fillet` (con **Cadena tangente** y selección de aristas ocultas en modo **Through**), `Chamfer`, `Split Body`, `Replace Face`, `ISO Thread`, `Wrap/Emboss`, Booleanas (`Union`, `Subtract`, `Intersect`) y transformaciones (`Move/Rotate`, `Mirror`, `Scale`, `Pattern`).
 - **Historial Paramétrico (DAG) y Variables:** árbol no destructivo con edición paramétrica de `Offset Plane` (`offsetMm`), variables globales con expresiones y proyectos locales `.gcad`.
-- **Análisis, Planos y Exportación:** inspector `Measure`, **Command Search** (`⌘F` / `Ctrl+F` / `X`), modos `Zebra`, `Draft`, `Overhang`, `Section View`, `X-Ray`, planos 2D **ISO A4 (SVG)** y exportación/importación `STEP`, `STL`, `3MF`, `OBJ`, `GLB`, `DXF` y `SVG`.
+- **Documentación, Análisis, Planos y Exportación:** **Manual de Usuario completo bilingüe** (`10` capítulos, `44` guías, `56` atajos), inspector `Measure`, **Command Search** (`⌘F` / `Ctrl+F` / `X`), modos `Zebra`, `Draft`, `Overhang`, `Section View`, `X-Ray`, planos 2D **ISO A4 (SVG)** y exportación/importación `STEP`, `STL`, `3MF`, `OBJ`, `GLB`, `DXF` y `SVG`.
 
-### Rendimiento y Eficiencia (`v1.2.0`)
-- **Huella ligera:** instaladores nativos de **9.2 MB en Windows (`.exe`)** / **11 MB en Linux (`.deb`)** / **11.1 MB en macOS (`.dmg`)** y núcleo 2D Rust WASM de **278 KB** (arranque en frío en **~1.0 ms**).
+### Rendimiento y Eficiencia (`v1.3.0`)
+- **Huella ligera:** instaladores nativos de **~9.2 MB en Windows (`.exe`)** / **~11 MB en Linux (`.deb`)** / **11.1 MB en macOS (`.dmg`)** y núcleo 2D Rust WASM de **272 KB** (arranque en frío en **0.94 ms**).
 - *Benchmarks reproducibles medidos en Apple M2 Pro (`darwin arm64`, Node `v22.16.0`, `npm run bench`):*
 
 | Operación | Mediana | p95 | Ops/s |
 | :--- | ---: | ---: | ---: |
-| Ajuste de trazo 120 Hz (`128 pts → Arco`) | `0.034 ms` | `0.048 ms` | `29,376` |
-| R-Tree Spatial Snap (`200 curvas`) | `0.013 ms` | `0.020 ms` | `78,174` |
-| Detección de perfiles y *Planar Split* (`100 curvas`) | `0.422 ms` | `0.570 ms` | `2,372` |
-| Solver de restricciones 2D (`LM`, 4 curvas / 7 restricciones) | `0.066 ms` | `0.080 ms` | `15,171` |
+| Ajuste de trazo 120 Hz (`128 pts → Arco`) | `0.034 ms` | `0.084 ms` | `29,520` |
+| R-Tree Spatial Snap (`200 curvas`) | `0.013 ms` | `0.035 ms` | `77,166` |
+| Detección de perfiles y *Planar Split* (`100 curvas`) | `0.428 ms` | `0.561 ms` | `2,337` |
+| Solver de restricciones 2D (`LM`, 4 curvas / 7 restricciones) | `0.067 ms` | `0.079 ms` | `14,870` |
 
 ### Limitaciones de la Fase Alpha / Beta
 - Pueden existir casos borde en operaciones B-Rep complejas (`Fillet` de radios grandes, `Shell` en superficies muy curvas o caras tangentes).
@@ -63,26 +63,26 @@ Welcome to the public community repository for **gCAD3D**, a precision parametri
 
 ### Quick Links
 - **Official Website, Manual & Tutorials:** [gcad3d.com.do](https://gcad3d.com.do)
-- **Download Installers (macOS `.dmg` · Windows `.exe` / `.msi` · Linux `.deb` / `.AppImage`):** [gCAD3D Releases (`v1.2.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
+- **Download Installers (macOS `.dmg` · Windows `.exe` / `.msi` · Linux `.deb` / `.AppImage`):** [gCAD3D Releases (`v1.3.0`)](https://github.com/Gualo24/gcad3d-community/releases/latest)
 - **TestFlight (iPadOS):** *In Apple Beta Review — public join link will be posted here once approved*
 - **Community (Ideas, Support & Showcase):** [GitHub Discussions](https://github.com/Gualo24/gcad3d-community/discussions)
 - **Report a Bug:** [Open Bug Report](https://github.com/Gualo24/gcad3d-community/issues/new?template=bug_report.yml)
 - **Quick Feedback:** [Feedback Form](https://github.com/Gualo24/gcad3d-community/issues/new?template=feedback.yml)
 - **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 
-### What Works Today (`v1.2.0`)
-- **120 Hz 3D Viewport & 2D Sketching (Rust WASM + `kurbo`):** lines, arcs, circles, rectangles, polygons (with exact numeric placement), ellipses, slots, `BSpline`, `Text 2D`, R-Tree spatial snapping, Blue/Green constraint solver, `Trim`, `Extend`, `Offset`, `Fillet 2D`, `Pattern`, `Project as Sketch`, and **Sketch on Face** with world-origin projection.
-- **B-Rep 3D Modeling (OpenCascade in Web Worker):** `Extrude` (with Draft, Auto Boolean, **Affected Bodies**, and `Shift+click` multi-region), `Revolve` (with helical `Subtract` threads), `Sweep`, `Loft`, `Fill` (`G0`/`G1`/`G2`), `Shell`, `Offset Face`, `Fillet` (with **Tangent chain**), `Chamfer`, `Split Body`, `Replace Face`, `ISO Thread`, `Wrap/Emboss`, Booleans (`Union`, `Subtract`, `Intersect`), and transforms (`Move/Rotate`, `Mirror`, `Scale`, `Pattern`).
+### What Works Today (`v1.3.0`)
+- **120 Hz 3D Viewport & 2D Sketching (Rust WASM + `kurbo`):** lines, arcs, circles, rectangles, polygons (with exact numeric placement), ellipses, slots, `BSpline`, `Text 2D`, R-Tree spatial snapping, Blue/Green constraint solver, `Trim`, `Extend`, `Offset`, `Fillet 2D`, `Pattern`, `Project as Sketch`, **Sketch on Face** with world-origin projection, and auto-hide of consumed sketches.
+- **B-Rep 3D Modeling (OpenCascade in Web Worker):** `Extrude` (one-step multi-profile extrude, explicit `Total (±half)` **Symmetric** readout, **Through All** subtract cuts, Draft, Auto Boolean, and **Affected Bodies**), `Revolve` (with helical `Subtract` threads), `Sweep`, `Loft`, `Fill` (`G0`/`G1`/`G2`), `Shell`, `Offset Face`, `Fillet` (with **Tangent chain** and occluded edge picking in **Through** mode), `Chamfer`, `Split Body`, `Replace Face`, `ISO Thread`, `Wrap/Emboss`, Booleans (`Union`, `Subtract`, `Intersect`), and transforms (`Move/Rotate`, `Mirror`, `Scale`, `Pattern`).
 - **Parametric History (DAG) & Variables:** non-destructive feature tree with editable `Offset Plane` (`offsetMm`), global variables with expressions, and local `.gcad` project files.
-- **Analysis, Drawings & CAD I/O:** live `Measure` inspector, **Command Search** (`⌘F` / `Ctrl+F` / `X`), `Zebra`, `Draft`, `Overhang`, `Section View`, `X-Ray`, **ISO A4 2D drawings (SVG)**, and `STEP`, `STL`, `3MF`, `OBJ`, `GLB`, `DXF`, and `SVG` import/export.
+- **Docs, Analysis, Drawings & CAD I/O:** complete bilingual **User Manual** (`10` chapters, `44` guides, `56` shortcuts), live `Measure` inspector, **Command Search** (`⌘F` / `Ctrl+F` / `X`), `Zebra`, `Draft`, `Overhang`, `Section View`, `X-Ray`, **ISO A4 2D drawings (SVG)**, and `STEP`, `STL`, `3MF`, `OBJ`, `GLB`, `DXF`, and `SVG` import/export.
 
-### Performance & Footprint (`v1.2.0`)
-- **Tiny footprint:** **9.2 MB Windows (`.exe`)** / **11 MB Linux (`.deb`)** / **11.1 MB macOS (`.dmg`)** native installers and a **278 KB** Rust 2D WASM kernel (**~1.0 ms** cold init).
+### Performance & Footprint (`v1.3.0`)
+- **Tiny footprint:** **~9.2 MB Windows (`.exe`)** / **~11 MB Linux (`.deb`)** / **11.1 MB macOS (`.dmg`)** native installers and a **272 KB** Rust 2D WASM kernel (**0.94 ms** cold init).
 - *Reproducible benchmarks on Apple M2 Pro (`darwin arm64`, Node `v22.16.0`, `npm run bench`):*
 
 | Operation | Median | p95 | Ops/s |
 | :--- | ---: | ---: | ---: |
-| 120 Hz Stylus Stroke Fit (`128 pts → Arc`) | `0.034 ms` | `0.048 ms` | `29,376` |
-| R-Tree Spatial Snap (`200 curves`) | `0.013 ms` | `0.020 ms` | `78,174` |
-| Closed Profile & Planar Split (`100 curves`) | `0.422 ms` | `0.570 ms` | `2,372` |
-| 2D Constraint Solver (`LM`, 4 curves / 7 constraints) | `0.066 ms` | `0.080 ms` | `15,171` |
+| 120 Hz Stylus Stroke Fit (`128 pts → Arc`) | `0.034 ms` | `0.084 ms` | `29,520` |
+| R-Tree Spatial Snap (`200 curves`) | `0.013 ms` | `0.035 ms` | `77,166` |
+| Closed Profile & Planar Split (`100 curves`) | `0.428 ms` | `0.561 ms` | `2,337` |
+| 2D Constraint Solver (`LM`, 4 curves / 7 constraints) | `0.067 ms` | `0.079 ms` | `14,870` |
