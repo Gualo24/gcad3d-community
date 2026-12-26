@@ -4,6 +4,18 @@ Todas las versiones siguen **Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`)**.
 
 ---
 
+## `v1.4.0` — 2026-12-26 (Beta Testers Release)
+
+### Added
+- **Servidor MCP nativo embebido para IA (`Model Context Protocol`):** gCAD3D integra un servidor MCP Streamable HTTP en Rust/Tauri para **macOS, Windows, Linux, iPadOS y Android** sin instalar Node.js ni servicios externos, con 23 herramientas B-Rep/DAG/topología y 3 recursos.
+- **3 modos de conexión conviviendo:**
+  1. **Aprobación en 1 clic y auto-lanzamiento (`gcad3d --mcp`):** si gCAD3D está cerrado, el agente lo abre automáticamente y muestra un diálogo en pantalla para aceptar sin copiar tokens.
+  2. **Modo Headless (`gcad3d --mcp --headless`) + entrega directa en chat:** modela en segundo plano con la ventana oculta, exporta `.STEP`, `.STL` y `.gcad` a `~/Downloads/gCAD3D-Exports/`, captura previsualizaciones PNG síncronas (`capture_viewport`) y permite abrir la ventana bajo demanda (`show_window`).
+  3. **Endpoint manual / LAN:** panel **Servidor MCP (IA)** en el Project Hub y barra superior con alcance `127.0.0.1` o `LAN` (para controlar iPad/Android en la misma Wi-Fi), token Bearer de 256 bits y copia rápida de configuración JSON.
+- **Sección dedicada IA / MCP en el Portal Web (`ES`/`EN`):** guía interactiva paso a paso con snippets listos para copiar en [gcad3d.com.do/#/mcp](https://gcad3d.com.do/#/mcp).
+
+---
+
 ## `v1.3.0` — 2026-12-25 (Beta Testers Release)
 
 ### Added
