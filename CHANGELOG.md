@@ -4,6 +4,21 @@ Todas las versiones siguen **Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`)**.
 
 ---
 
+## `v1.4.1` — 2026-12-28 (Beta Testers Release)
+
+### Added
+- **2 nuevos tutoriales avanzados bilingües (`ES`/`EN`, 13 en total):** *Cuerpo de Válvula con Bridas (Flanged Valve Manifold)* y *Ensamblaje de Pinza Mecánica (Mechanical Gripper Assembly)* completo con sus 10 pernos pivote y 10 tuercas hexagonales en [gcad3d.com.do](https://gcad3d.com.do).
+
+### Changed
+- **Herramienta `Slot` con ancho decimal y colocación numérica:** nuevo campo editable de ancho (`W = 15 mm / R 7.5 mm`) con soporte de expresiones, barra numérica exacta (`X, Y, L, ∠°`), modo *Across Flats* en **Polygon**, atajo `A` para **Align**, acceso a **Command Search** con `Space` / `⌘K` y renombre inline de carpetas en **Items**.
+
+### Fixed
+- **Seguridad multi-cuerpo y visibilidad:** los cuerpos ocultos quedan excluidos de `Extrude (Auto)`, `Mirror 3D`, `Translate (2-Point)` y `Scale 3D`; preservación del orden de índices en `Union` / `Subtract` / `Fillet` / `Chamfer`; visibilidad de carpetas y nombres legibles de miembros en **Items**.
+- **Boceto, Medición, Extrude y Chamfer:** `Trim 2D` analítico, planos en ángulo verticales, píldora de distancia de `Extrude` siempre accesible en vista estricta `TOP`, cálculo de `Ø / R` en aristas circulares cerradas dentro de **Measure** (sin solapar `Fillet`) y respaldo de holgura en `Chamfer`.
+- **MCP móvil, Portal Web y build Windows:** guardas `cfg(desktop)` para builds iOS/Android, pestañas por sistema operativo (`macOS`/`Windows`/`Linux`) en [gcad3d.com.do/#/mcp](https://gcad3d.com.do/#/mcp) y flags `--enable-reference-types` / `--enable-bulk-memory` en `wasm-opt` para instaladores Windows.
+
+---
+
 ## `v1.4.0` — 2026-12-26 (Beta Testers Release)
 
 ### Added
