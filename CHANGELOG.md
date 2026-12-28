@@ -4,6 +4,16 @@ Todas las versiones siguen **Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`)**.
 
 ---
 
+## `v1.5.0` — 2026-12-28 (Beta Testers Release)
+
+### Added
+- **Modo Visualización PBR (`⇧⌘\`):** biblioteca de 28+ materiales PBR asignables por cuerpo o cara, edición en vivo de *Materiales utilizados* y materiales personalizados, 6 entornos de estudio HDRI con suelo de sombra en `minZ`, cámara con distancia focal y DoF, calcomanías (`Decals`), captura PNG 2x y exportación `.GLB` multi-material.
+- **Planos Técnicos 2D Asociativos (`ISO` / `ANSI`):** espacio de trabajo 2D a 120 Hz con motor HLR exacto en OpenCascade (aristas visibles y líneas ocultas discontinuas), preferencias ISO (1.º ángulo) y ANSI (3.º ángulo), formatos A4–A0 / ANSI A–E, vistas `Base`, `Projected`, `Section View` (corte B-Rep con achurado 45° + *Flip*), `Detail View` (recorte analítico 2D ampliado), selector de cuerpos incluidos, cotas lineales/`R`/`Ø`/`°` con tolerancias (`±`, desviación, límites), *Center Marks*, *Centerlines*, notas con *leaders*, cajetín editable y sincronización asociativa con el historial 3D.
+- **Exportación profesional de Planos 2D:** **PDF vectorial 1:1**, **DXF multicapa** (`VISIBLE`, `HIDDEN`, `HATCH`, `CENTERLINES`, `DIMENSIONS`, `ANNOTATIONS`, `TITLEBLOCK`) y **SVG 1:1 en mm** con guardado nativo Tauri/Web.
+- **Documentación del Portal Web ampliada (`ES`/`EN`):** Manual de Usuario expandido a 12 capítulos en [gcad3d.com.do](https://gcad3d.com.do) cubriendo Visualización PBR y Planos Técnicos 2D, más tablas actualizadas de atajos y formatos (`.pdf`).
+
+---
+
 ## `v1.4.1` — 2026-12-28 (Beta Testers Release)
 
 ### Added
